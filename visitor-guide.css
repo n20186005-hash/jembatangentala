@@ -51,3 +51,10 @@
     grid-template-columns: 1fr;
   }
 }
+.visitor-guide .archive {
+  max-width: 42rem;
+  margin-block: 1.5rem;
+}
+.visitor-guide .archive img {
+  height: auto;
+}
